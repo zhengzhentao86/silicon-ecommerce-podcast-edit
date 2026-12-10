@@ -1,4 +1,28 @@
-# 硅基新电商播客剪辑
+# 硅基新电商播客剪辑｜精剪电商访谈
+
+从电商访谈中提取精华开场，处理补录、配乐与剪口，保留原话上下文和修改依据。
+
+[郑镇涛 AI 电商技能库](https://zhengzhentao86.github.io/ai-ecommerce-skills/) · [在线示例](https://zhengzhentao86.github.io/ai-ecommerce-skills/silicon-ecommerce-podcast-edit.html) · [English](README_EN.md) · [下载技能包](https://github.com/zhengzhentao86/silicon-ecommerce-podcast-edit/releases/latest/download/silicon-ecommerce-podcast-edit.zip)
+
+## 这样开始
+
+获授权的访谈录音、已有转录或带时间码的修改意见。实际剪辑需要本地音频工具。
+
+> 这期电商访谈先剪一段精华开场，保留嘉宾对数据适用范围的说明。
+
+**教学示例**　选取完整结论及其条件，接主持人和嘉宾介绍，再回正文。补录先对齐音量与停顿，不改变原意。
+
+```bash
+npx skills add zhengzhentao86/silicon-ecommerce-podcast-edit --skill silicon-ecommerce-podcast-edit
+```
+
+[安装说明](docs/INSTALLATION.md) · [案例](docs/EXAMPLES.md) · [常见问题](docs/FAQ.md) · [场景选择](docs/USE-CASES.md)
+
+相关技能　[直播切片剪辑](https://github.com/zhengzhentao86/live-stream-clip-editor) · [品牌视频经营分析](https://github.com/zhengzhentao86/brand-video-analysis)
+
+**许可**　MIT，详见仓库许可文件。
+
+---
 
 把科技、商业访谈做成可试听、可追溯、可继续修改的播客。技能包含制作流程、局部修改规则和两个执行工具，供支持 `SKILL.md` 的AI助手使用。
 

@@ -1,6 +1,6 @@
 ---
 name: silicon-ecommerce-podcast-edit
-description: "剪辑《硅基新电商》及同类科技商业访谈播客：内容删减、气口与卡壳精修、观点精华开场、本人补录、分层BGM、章节与音频核验。用户要求剪播客、修改已剪版本或接入介绍录音时使用；只有文案写作或其他类型短视频剪辑时不默认触发。"
+description: 硅基新电商播客剪辑。播客剪辑 Skill、电商播客、商业访谈精剪、播客精华、音频剪辑。从电商访谈中提取精华开场，处理补录、配乐与剪口，保留原话上下文和修改依据。用于电商访谈的音频精剪、开场、章节与补录。直播带货录屏拆短片用直播切片。 Edit e-commerce podcast interviews, highlights and pickup recordings.
 ---
 
 # 硅基新电商播客剪辑
